@@ -436,7 +436,6 @@ class LighthouseSampler implements BenchmarkSampler<NavigationSample> {
           height: 8000,
           deviceScaleFactor: 1
         },
-        throttling: false,
         logLevel: 'error',
         output: 'html',
         onlyCategories: ['accessibility'],
